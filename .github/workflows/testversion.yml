@@ -1,0 +1,68 @@
+name: testversion
+
+# Only on this branch: builds an installable test version for Jellyfin 12.x and commits the zip and a
+# plugin repository manifest to testversion/. No GitHub release, and nothing reaches main.
+on:
+  push:
+    branches: [testversion]
+
+permissions:
+  contents: write
+
+env:
+  VERSION: 2.4.1
+  LINE: 13
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+
+      - name: Web app
+        working-directory: web
+        run: npm ci && npm run check && npm run build
+
+      - name: Covers
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          scripts/covers.sh
+
+      - uses: actions/setup-dotnet@v4
+        with:
+          global-json-file: global.json
+          dotnet-version: |
+            8.0.x
+            9.0.x
+
+      - name: Build and test every Jellyfin line
+        run: |
+          dotnet build -c Release
+          dotnet test -c Release --no-build
+
+      - name: Package for Jellyfin 12.x
+        run: |
+          rm -rf src/Jellyfin.Plugin.Doomsday/bin src/Jellyfin.Plugin.Doomsday/obj
+          dotnet build src/Jellyfin.Plugin.Doomsday -c Release -f net10.0 -p:PluginVersion=$VERSION -p:JellyfinLine=$LINE
+          mkdir -p testversion
+          zip="doomsday_$VERSION.$LINE.zip"
+          rm -f testversion/*
+          zip -j "testversion/$zip" src/Jellyfin.Plugin.Doomsday/bin/Release/net10.0/Jellyfin.Plugin.Doomsday.dll
+          curl -fsSL https://raw.githubusercontent.com/tjklint/jellyfin-doomsday/gh-pages/manifest.json -o testversion/manifest.json
+          python3 scripts/update_manifest.py testversion/manifest.json "$VERSION.$LINE" 12.4.0.0 \
+            "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/testversion/testversion/$zip" "testversion/$zip" \
+            "Testversion: Doomsday öffnet schneller, und die Grafiken im Versionsverlauf passen in die Seite."
+
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f testversion
+          git commit -m "chore: add test version $VERSION.$LINE"
+          git push origin HEAD:testversion
