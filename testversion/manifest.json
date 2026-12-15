@@ -1,0 +1,205 @@
+[
+  {
+    "guid": "81b22e4d-41fe-45f9-a86b-3600b32c8bd4",
+    "name": "Doomsday",
+    "owner": "tjklint",
+    "category": "General",
+    "versions": [
+      {
+        "version": "2.4.1.13",
+        "changelog": "Testversion: Doomsday \u00f6ffnet schneller, und die Grafiken im Versionsverlauf passen in die Seite.",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://raw.githubusercontent.com/djdanby/jellyfin-doomsday/testversion/testversion/doomsday_2.4.1.13.zip",
+        "checksum": "f500a3bcb9105a0e57b2dda90e947e9a",
+        "timestamp": "2026-12-15T16:36:15Z"
+      },
+      {
+        "version": "2.4.1.12",
+        "changelog": "A new franchise: John Wick.\n\n### Added\n- **John Wick.** The four Keanu Reeves films, *The Continental* and *Ballerina*, from 2014 to 2025, with 61 character debuts. Three routes:\n  - *Release order*\n  - *Chronological*, starting in 1970s New York with *The Continental*, with *Ballerina* between *Chapter 3* and *Chapter 4*\n  - *Wick saga*: just the four films\n\n  (#116, thanks @NerdButler)\n\n<img src=\"https://github.com/tjklint/jellyfin-doomsday/releases/download/v2.4.1/john-wick.jpg\" alt=\"John Wick&#x27;s first chapter\" style=\"max-width:100%;max-height:320px\">\n\n### Fixed\n- The site no longer says \"The The\" before a route whose name already starts with \"The\", as on the James Bond page (#118, thanks @NerdButler for spotting it).\n\n### Upgrade\nUpdate **Doomsday** in *Dashboard \u2192 Plugins* and restart Jellyfin.",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/tjklint/jellyfin-doomsday/releases/download/v2.4.1/doomsday_2.4.1.12.zip",
+        "checksum": "4e241f463adced2d3cfb3c892cdcd39a",
+        "timestamp": "2026-12-15T13:27:21Z"
+      },
+      {
+        "version": "2.4.1.11",
+        "changelog": "A new franchise: John Wick.\n\n### Added\n- **John Wick.** The four Keanu Reeves films, *The Continental* and *Ballerina*, from 2014 to 2025, with 61 character debuts. Three routes:\n  - *Release order*\n  - *Chronological*, starting in 1970s New York with *The Continental*, with *Ballerina* between *Chapter 3* and *Chapter 4*\n  - *Wick saga*: just the four films\n\n  (#116, thanks @NerdButler)\n\n<img src=\"https://github.com/tjklint/jellyfin-doomsday/releases/download/v2.4.1/john-wick.jpg\" alt=\"John Wick&#x27;s first chapter\" style=\"max-width:100%;max-height:320px\">\n\n### Fixed\n- The site no longer says \"The The\" before a route whose name already starts with \"The\", as on the James Bond page (#118, thanks @NerdButler for spotting it).\n\n### Upgrade\nUpdate **Doomsday** in *Dashboard \u2192 Plugins* and restart Jellyfin.",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/tjklint/jellyfin-doomsday/releases/download/v2.4.1/doomsday_2.4.1.11.zip",
+        "checksum": "a08f331f1b75621dce00b6d2770aa506",
+        "timestamp": "2026-12-15T13:27:21Z"
+      },
+      {
+        "version": "2.4.1.10",
+        "changelog": "A new franchise: John Wick.\n\n### Added\n- **John Wick.** The four Keanu Reeves films, *The Continental* and *Ballerina*, from 2014 to 2025, with 61 character debuts. Three routes:\n  - *Release order*\n  - *Chronological*, starting in 1970s New York with *The Continental*, with *Ballerina* between *Chapter 3* and *Chapter 4*\n  - *Wick saga*: just the four films\n\n  (#116, thanks @NerdButler)\n\n<img src=\"https://github.com/tjklint/jellyfin-doomsday/releases/download/v2.4.1/john-wick.jpg\" alt=\"John Wick&#x27;s first chapter\" style=\"max-width:100%;max-height:320px\">\n\n### Fixed\n- The site no longer says \"The The\" before a route whose name already starts with \"The\", as on the James Bond page (#118, thanks @NerdButler for spotting it).\n\n### Upgrade\nUpdate **Doomsday** in *Dashboard \u2192 Plugins* and restart Jellyfin.",
+        "targetAbi": "10.10.0.0",
+        "sourceUrl": "https://github.com/tjklint/jellyfin-doomsday/releases/download/v2.4.1/doomsday_2.4.1.10.zip",
+        "checksum": "5c43a01c1152c32b7d7a1a39229d7740",
+        "timestamp": "2026-12-15T13:27:21Z"
+      },
+      {
+        "version": "2.4.0.12",
+        "changelog": "Doomsday now runs on Jellyfin 10.10 and 10.11, as well as 12.x.\n\n### Added\n- **Jellyfin 10.10 and 10.11.** Each release now has one build per Jellyfin line, and Jellyfin installs the one made for your server. The versions end in the line they're for: `2.4.0.10` for 10.10, `2.4.0.11` for 10.11 and `2.4.0.12` for 12.x. Everything works the same on all three: the map, watch progress, your own orders, playlists, collections and requests (#112). This also fixes Doomsday missing from the catalog on 10.11 (#115, thanks @dullsafteypin for reporting it).\n\n### Upgrade\n- **Jellyfin 12.x:** update **Doomsday** in *Dashboard \u2192 Plugins* and restart Jellyfin.\n- **Jellyfin 10.10 or 10.11:** in *Dashboard \u2192 Plugins \u2192 Repositories*, add `https://raw.githubusercontent.com/tjklint/jellyfin-doomsday/gh-pages/manifest.json`, then install **Doomsday** from the catalog and restart Jellyfin.",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/tjklint/jellyfin-doomsday/releases/download/v2.4.0/doomsday_2.4.0.12.zip",
+        "checksum": "8d9f0cf6c27d3b36a1553561cf46715e",
+        "timestamp": "2026-12-14T16:05:41Z"
+      },
+      {
+        "version": "2.4.0.11",
+        "changelog": "Doomsday now runs on Jellyfin 10.10 and 10.11, as well as 12.x.\n\n### Added\n- **Jellyfin 10.10 and 10.11.** Each release now has one build per Jellyfin line, and Jellyfin installs the one made for your server. The versions end in the line they're for: `2.4.0.10` for 10.10, `2.4.0.11` for 10.11 and `2.4.0.12` for 12.x. Everything works the same on all three: the map, watch progress, your own orders, playlists, collections and requests (#112). This also fixes Doomsday missing from the catalog on 10.11 (#115, thanks @dullsafteypin for reporting it).\n\n### Upgrade\n- **Jellyfin 12.x:** update **Doomsday** in *Dashboard \u2192 Plugins* and restart Jellyfin.\n- **Jellyfin 10.10 or 10.11:** in *Dashboard \u2192 Plugins \u2192 Repositories*, add `https://raw.githubusercontent.com/tjklint/jellyfin-doomsday/gh-pages/manifest.json`, then install **Doomsday** from the catalog and restart Jellyfin.",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/tjklint/jellyfin-doomsday/releases/download/v2.4.0/doomsday_2.4.0.11.zip",
+        "checksum": "97785b1de50fc78e5e1d43849946aada",
+        "timestamp": "2026-12-14T16:05:41Z"
+      },
+      {
+        "version": "2.4.0.10",
+        "changelog": "Doomsday now runs on Jellyfin 10.10 and 10.11, as well as 12.x.\n\n### Added\n- **Jellyfin 10.10 and 10.11.** Each release now has one build per Jellyfin line, and Jellyfin installs the one made for your server. The versions end in the line they're for: `2.4.0.10` for 10.10, `2.4.0.11` for 10.11 and `2.4.0.12` for 12.x. Everything works the same on all three: the map, watch progress, your own orders, playlists, collections and requests (#112). This also fixes Doomsday missing from the catalog on 10.11 (#115, thanks @dullsafteypin for reporting it).\n\n### Upgrade\n- **Jellyfin 12.x:** update **Doomsday** in *Dashboard \u2192 Plugins* and restart Jellyfin.\n- **Jellyfin 10.10 or 10.11:** in *Dashboard \u2192 Plugins \u2192 Repositories*, add `https://raw.githubusercontent.com/tjklint/jellyfin-doomsday/gh-pages/manifest.json`, then install **Doomsday** from the catalog and restart Jellyfin.",
+        "targetAbi": "10.10.0.0",
+        "sourceUrl": "https://github.com/tjklint/jellyfin-doomsday/releases/download/v2.4.0/doomsday_2.4.0.10.zip",
+        "checksum": "99f097fa03df8bd248e14830f63c84f2",
+        "timestamp": "2026-12-14T16:05:41Z"
+      },
+      {
+        "version": "2.3.0.0",
+        "changelog": "Request missing titles through Seerr, and a new franchise: Fast & Furious.\n\n### Added\n- **Requests through Seerr.** A title you don't have now has a **Request** button on its card. Requests go through as you, so your own Seerr permissions, quota and approval rules apply. The card then shows where the title stands: waiting for approval, approved, or already in Seerr and waiting for Jellyfin's next scan. For a show, only the seasons on that stop are requested. Seerr is the successor to Overseerr and Jellyseerr. (#107, #110, thanks @NerdButler for asking in #100)\n- **Fast & Furious.** All eleven films from *The Fast and the Furious* (2001) to *Fast X* (2023), with 54 character debuts and a countdown to *Fast Forever*. Two routes: *Release order* and *Chronological*, which moves *Tokyo Drift* to after *Fast & Furious 6* (#108, thanks @NerdButler).\n\n<img src=\"https://github.com/tjklint/jellyfin-doomsday/releases/download/v2.3.0/seerr-request.jpg\" alt=\"Requesting Iron Man 2 from its card\" style=\"max-width:100%;max-height:320px\">\n\n<img src=\"https://github.com/tjklint/jellyfin-doomsday/releases/download/v2.3.0/fast-and-furious.jpg\" alt=\"Fast &amp; Furious&#x27;s first chapter\" style=\"max-width:100%;max-height:320px\">\n\n### Changed\n- A title card now closes from the \u00d7 in its corner, so its buttons fit on one row (#109).\n\n### Upgrade\nUpdate **Doomsday** in *Dashboard \u2192 Plugins* and restart Jellyfin.\n\nTo turn on requests, open Doomsday's settings and fill in **Seerr URL** (as Jellyfin reaches it, e.g. `http://seerr:5055`) and **API key** (in Seerr under *Settings \u2192 General*). The key stays on your server; browsers never see it.",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/tjklint/jellyfin-doomsday/releases/download/v2.3.0/doomsday_2.3.0.0.zip",
+        "checksum": "8b4da598ffcb86f73a38695c75facfac",
+        "timestamp": "2026-12-12T21:45:24Z"
+      },
+      {
+        "version": "2.2.3.0",
+        "changelog": "Two new franchises: the Conjuring Universe and Jurassic Park.\n\n### Added\n- **The Conjuring Universe.** All ten films from *The Conjuring* (2013) to *Last Rites* (2025), with 40 character debuts and a countdown to *First Communion*. Three routes:\n  - *Release order*\n  - *Chronological*, starting at Valak's abbey in 1952 with *The Nun*\n  - *The Warren files*: just the four mainline Conjuring films\n\n  (#92, thanks @Farsen976)\n- **Jurassic Park.** All seven films, the short *Battle at Big Rock*, and every season of *Camp Cretaceous* and *Chaos Theory*, with 78 character debuts. Two routes: *Release order* and *Chronological* (#94, thanks @silasmcnutt).\n\n<img src=\"https://github.com/tjklint/jellyfin-doomsday/releases/download/v2.2.3/conjuring.jpg\" alt=\"The Conjuring&#x27;s chronological route\" style=\"max-width:100%;max-height:320px\">\n\n<img src=\"https://github.com/tjklint/jellyfin-doomsday/releases/download/v2.2.3/jurassic-park.jpg\" alt=\"Jurassic Park&#x27;s first chapter\" style=\"max-width:100%;max-height:320px\">\n\n### Fixed\n- Charlotte Lockwood now debuts in *Jurassic World Dominion*, where she's first played on screen (#96).\n- `scripts/emblem.sh` now capitalises artist credits on macOS too (#95).\n\n### Upgrade\nUpdate **Doomsday** in *Dashboard \u2192 Plugins* and restart Jellyfin.",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/tjklint/jellyfin-doomsday/releases/download/v2.2.3/doomsday_2.2.3.0.zip",
+        "checksum": "db8d051145869b523b71512ddfadb91b",
+        "timestamp": "2026-12-12T05:23:14Z"
+      },
+      {
+        "version": "2.2.2.0",
+        "changelog": "Two new franchises: the DC Extended Universe and Transformers.\n\n### Added\n- **DC Extended Universe.** All fifteen films, *Zack Snyder's Justice League* and *Peacemaker* season 1, 2013 to 2023, with 101 character debuts. Three routes:\n  - *Release order*\n  - *Chronological*, starting with Diana in 1918 and using the theatrical *Justice League*\n  - *Snyderverse*: *Man of Steel*, *Batman v Superman* and the Snyder cut\n  \n  (#89)\n- **Transformers.** The seven live-action films plus *Transformers One*, with 68 character debuts. Two routes: *Release order*, and *Chronological*, which starts on Cybertron and goes through *Bumblebee* and *Rise of the Beasts* before the 2007 film (#88).\n\n<img src=\"https://github.com/tjklint/jellyfin-doomsday/releases/download/v2.2.2/dceu.jpg\" alt=\"The DCEU&#x27;s chronological route\" style=\"max-width:100%;max-height:320px\">\n\n<img src=\"https://github.com/tjklint/jellyfin-doomsday/releases/download/v2.2.2/transformers.jpg\" alt=\"Transformers&#x27; first chapter\" style=\"max-width:100%;max-height:320px\">\n\n### Upgrade\nUpdate **Doomsday** in *Dashboard \u2192 Plugins* and restart Jellyfin.",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/tjklint/jellyfin-doomsday/releases/download/v2.2.2/doomsday_2.2.2.0.zip",
+        "checksum": "bfce7f3c4a6cef728720e28452525534",
+        "timestamp": "2026-12-11T04:31:57Z"
+      },
+      {
+        "version": "2.2.1.0",
+        "changelog": "Doomsday remembers where you were in each franchise.\n\n### Fixed\n- **Each franchise remembers its route.** Switch from Star Wars on *Machete order* to the MCU and back, and you're on *Machete order* again, not *Release order*. Each franchise reopens on the route you last had open there, including after a reload. A franchise you haven't opened yet starts on the last route you picked, if it has that route (#87).\n\n<img src=\"https://github.com/tjklint/jellyfin-doomsday/releases/download/v2.2.1/remember-route.gif\" alt=\"Switching franchises keeps each one&#x27;s route\" style=\"max-width:100%;max-height:320px\">\n\n### Upgrade\nUpdate **Doomsday** in *Dashboard \u2192 Plugins* and restart Jellyfin.",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/tjklint/jellyfin-doomsday/releases/download/v2.2.1/doomsday_2.2.1.0.zip",
+        "checksum": "9734cdeb6620d7aaba38e109018867f3",
+        "timestamp": "2026-12-11T01:42:52Z"
+      },
+      {
+        "version": "2.2.0.0",
+        "changelog": "Every franchise gets a proper emblem, and adding a new one is now a single file.\n\n### New\n- **New emblems.** Every franchise now has an emblem from [game-icons.net](https://game-icons.net): a starfighter for Star Wars, a ringed planet for Star Trek, a gargoyle for the DCAU and more. You'll see them in the picker, the franchise bar, header buttons and covers. The MCU keeps Doomsday's mask (#85).\n- **Adding a franchise is one file.** A new franchise is just `packs/<id>.json`. `scripts/emblem.sh` fetches and credits its emblem, and the covers are drawn from the pack automatically (#85).\n\n<img src=\"https://github.com/tjklint/jellyfin-doomsday/releases/download/v2.2.0/new-emblems.jpg\" alt=\"The franchise picker with the new emblems\" style=\"max-width:100%;max-height:320px\">\n\n<img src=\"https://github.com/tjklint/jellyfin-doomsday/releases/download/v2.2.0/header-buttons.jpg\" alt=\"Header buttons with the new emblems\" style=\"max-width:100%;max-height:320px\">\n\n### Fixed\n- **Cover roads.** The stops on the road at the bottom of each playlist and collection cover now sit on the road and are round again (#85).\n\n<img src=\"https://github.com/tjklint/jellyfin-doomsday/releases/download/v2.2.0/new-covers.jpg\" alt=\"Playlist covers with the new emblems\" style=\"max-width:100%;max-height:320px\">\n\n### Upgrade\nUpdate **Doomsday** in *Dashboard \u2192 Plugins* and restart Jellyfin. Existing playlists and collections pick up the new covers when Jellyfin refreshes their images.",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/tjklint/jellyfin-doomsday/releases/download/v2.2.0/doomsday_2.2.0.0.zip",
+        "checksum": "934b81154e80ffee0ba6b59ba28087c9",
+        "timestamp": "2026-12-11T01:03:29Z"
+      },
+      {
+        "version": "2.1.0.0",
+        "changelog": "Tick off what you've already seen, even if it isn't in your library.\n\n### New\n- **Mark as watched.** Saw a title at the cinema or on another service? Open it on the map and press **Mark as watched**, with no need to download it just to tick it off. Its poster shows in full colour with the watched seal, it counts toward your progress on every route and franchise it's on, and **Not watched yet** takes it back. Marks are kept per person on your server (#84).\n\n<img src=\"https://github.com/tjklint/jellyfin-doomsday/releases/download/v2.1.0/mark-as-watched.jpg\" alt=\"Mark a title as watched from its card\" style=\"max-width:100%;max-height:320px\">\n\n<img src=\"https://github.com/tjklint/jellyfin-doomsday/releases/download/v2.1.0/watched-elsewhere.jpg\" alt=\"A title marked as watched elsewhere\" style=\"max-width:100%;max-height:320px\">\n\n### Upgrade\nUpdate **Doomsday** in *Dashboard \u2192 Plugins* and restart Jellyfin.",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/tjklint/jellyfin-doomsday/releases/download/v2.1.0/doomsday_2.1.0.0.zip",
+        "checksum": "7d648a637634a8e0c7a331d47d3f86f6",
+        "timestamp": "2026-12-10T06:02:45Z"
+      },
+      {
+        "version": "2.0.7.0",
+        "changelog": "A new franchise, a new Horror shelf, and a few tidy-ups.\n\n### New\n- **Final Destination.** All six films, from *Final Destination* (2000) to *Final Destination Bloodlines* (2025), in release order or story order (which opens on *Final Destination 5*'s bridge collapse), with 34 character debuts. It sits on a new **Horror** shelf. Thanks @Farsen976 (#80).\n\n<img src=\"https://github.com/tjklint/jellyfin-doomsday/releases/download/v2.0.7/final-destination.jpg\" alt=\"Final Destination in Doomsday\" style=\"max-width:100%;max-height:320px\">\n\n### Fixed\n- The franchise bar shows its scrollbar again, so you can reach every franchise with a mouse (#80).\n- The Boys' story-order tab is called **Chronological**, like every other franchise (#82).\n- Fixed a typo on the Final Destination playlist covers (#83).\n\n### Upgrade\nUpdate **Doomsday** in *Dashboard \u2192 Plugins* and restart Jellyfin. New franchises show up in a tip; pick them under *Edit* next to your franchises.",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/tjklint/jellyfin-doomsday/releases/download/v2.0.7/doomsday_2.0.7.0.zip",
+        "checksum": "643272b127fd3cacb93a2daede63d862",
+        "timestamp": "2026-12-10T05:56:52Z"
+      },
+      {
+        "version": "2.0.6.0",
+        "changelog": "Two new franchises, and an easier way to pick between them.\n\n### New\n- **The Boys.** All five seasons, *Gen V* and *Diabolical*, in release order, story order or the main series only, with 31 character debuts and a countdown to *Vought Rising* on March 3, 2027. Thanks @Farsen976 (#76).\n- **DC Animated Universe.** 13 shows and films, from *Batman: The Animated Series* in 1992 to *Justice League vs. the Fatal Five* in 2019. Watch in release order, story order (Gotham, then the League, then Batman Beyond's Neo-Gotham), or just Batman's story. It has 84 character debuts with their voice actors (#78).\n- **Franchises on shelves.** The franchise picker, the switcher and the admin settings now group franchises into Superheroes, Sci-fi & space and Fantasy & adventure, most popular first. Each shelf has a **Pick all** button, and on phones each franchise is a compact row (#79).\n\n<img src=\"https://github.com/tjklint/jellyfin-doomsday/releases/download/v2.0.6/franchise-shelves.jpg\" alt=\"Franchises grouped on shelves\" style=\"max-width:100%;max-height:320px\">\n\n<img src=\"https://github.com/tjklint/jellyfin-doomsday/releases/download/v2.0.6/dcau.jpg\" alt=\"The DC Animated Universe in Doomsday\" style=\"max-width:100%;max-height:320px\">\n\n<img src=\"https://github.com/tjklint/jellyfin-doomsday/releases/download/v2.0.6/the-boys.jpg\" alt=\"The Boys, counting down to Vought Rising\" style=\"max-width:100%;max-height:320px\">\n\n### Fixed\n- A finale that comes out on streaming now says **Streaming** with its date, instead of \"In theaters\" (#76, #77).\n\n### Upgrade\nUpdate **Doomsday** in *Dashboard \u2192 Plugins* and restart Jellyfin. New franchises show up in a tip; pick them under *Edit* next to your franchises.",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/tjklint/jellyfin-doomsday/releases/download/v2.0.6/doomsday_2.0.6.0.zip",
+        "checksum": "485e7057b1c680530427cbc4114e4568",
+        "timestamp": "2026-12-09T19:06:19Z"
+      },
+      {
+        "version": "2.0.5.0",
+        "changelog": "Make your own watch order.\n\n### New\n- **Your own order.** Disagree with a guide? Click **Make my own order** next to the route tabs and drag a franchise's titles into the order you want, with a mouse, by touch, or with the arrow keys. Take out what you'd skip, add back anything from the franchise, or start over from any of its routes (#75).\n- Your order gets its own tab, and the map, progress, \"up next\" and **Save as playlist** all follow it. Each person on the server has their own, saved on the server so it follows you across devices, and nobody else sees it.\n\n<img src=\"https://github.com/tjklint/jellyfin-doomsday/releases/download/v2.0.5/custom-order.gif\" alt=\"Dragging titles into your own order\" style=\"max-width:100%;max-height:320px\">\n\n<img src=\"https://github.com/tjklint/jellyfin-doomsday/releases/download/v2.0.5/your-order-tab.jpg\" alt=\"Your order as its own tab\" style=\"max-width:100%;max-height:320px\">\n\n### Fixed\n- Inside Jellyfin's web app, the title card and the new editor now open above Jellyfin's top bar instead of under it.\n\n### Upgrade\nUpdate **Doomsday** in *Dashboard \u2192 Plugins* and restart Jellyfin.",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/tjklint/jellyfin-doomsday/releases/download/v2.0.5/doomsday_2.0.5.0.zip",
+        "checksum": "59b564605c1679f75b644e653db6553b",
+        "timestamp": "2026-12-09T05:08:09Z"
+      },
+      {
+        "version": "2.0.4.0",
+        "changelog": "Two new franchises: Harry Potter, and Alien & Predator.\n\n### New\n- **Harry Potter.** All eight Harry Potter films and the three Fantastic Beasts films, in release order and story order, with 49 character debuts and its own covers. Thanks @Farsen976 (#72).\n- **Alien & Predator.** 17 titles on one shared timeline: the Alien films, *Alien: Earth* season 1, the Predator films (*Prey*, *Killer of Killers* and *Badlands* included) and both AVP crossovers. Story order runs from 841 AD to the far future, with 82 character debuts, from Ripley and Dutch to the Xenomorph and the Predator (#74).\n\n<img src=\"https://github.com/tjklint/jellyfin-doomsday/releases/download/v2.0.4/alien-predator.jpg\" alt=\"Alien &amp; Predator in Doomsday\" style=\"max-width:100%;max-height:320px\">\n\n<img src=\"https://github.com/tjklint/jellyfin-doomsday/releases/download/v2.0.4/harry-potter.jpg\" alt=\"Harry Potter in Doomsday\" style=\"max-width:100%;max-height:320px\">\n\n<img src=\"https://github.com/tjklint/jellyfin-doomsday/releases/download/v2.0.4/new-covers.jpg\" alt=\"The new route covers\" style=\"max-width:100%;max-height:320px\">\n\n### Upgrade\nUpdate **Doomsday** in *Dashboard \u2192 Plugins* and restart Jellyfin. New franchises show up in a tip; pick them under *Edit* next to your franchises.",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/tjklint/jellyfin-doomsday/releases/download/v2.0.4/doomsday_2.0.4.0.zip",
+        "checksum": "27d86d567d840136cf179223be720a66",
+        "timestamp": "2026-12-09T00:42:16Z"
+      },
+      {
+        "version": "2.0.3.0",
+        "changelog": "A new franchise, and a way back to Jellyfin from Doomsday's own page.\n\n### New\n- **The Hunger Games.** All six films, from *The Ballad of Songbirds & Snakes* to *Sunrise on the Reaping*, in release order and story order, with 27 character debuts and its own covers. Thanks @UberMetroid (#66).\n\n### Fixed\n- **No way back to Jellyfin** from the standalone page (`/Doomsday/`, used without Plugin Pages). It now has a \"\u2190 Jellyfin\" link to the home screen (#68).\n- **The top-left label** paired the current franchise's emblem with the name \"Doomsday\", which read like a wrong label. It now shows Doomsday's own mark, and the browser tab names the franchise you're on (#68).\n\n<img src=\"https://github.com/tjklint/jellyfin-doomsday/releases/download/v2.0.3/hunger-games.jpg\" alt=\"The Hunger Games in Doomsday, with the new Jellyfin link\" style=\"max-width:100%;max-height:320px\">\n\n<img src=\"https://github.com/tjklint/jellyfin-doomsday/releases/download/v2.0.3/hunger-games-covers.jpg\" alt=\"The Hunger Games route covers\" style=\"max-width:100%;max-height:320px\">\n\n### Upgrade\nUpdate **Doomsday** in *Dashboard \u2192 Plugins* and restart Jellyfin. New franchises show up in a tip; pick them under *Edit* next to your franchises.",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/tjklint/jellyfin-doomsday/releases/download/v2.0.3/doomsday_2.0.3.0.zip",
+        "checksum": "9fe4c079aa8f3f8377ec6d07d4220033",
+        "timestamp": "2026-12-08T18:39:51Z"
+      },
+      {
+        "version": "2.0.2.0",
+        "changelog": "One more fix for servers behind Cloudflare or another CDN.\n\n### Fixed\n- **Header buttons stuck on an old version.** Cloudflare's *Browser Cache TTL* setting can tell browsers to keep Doomsday's header script for hours, even though Jellyfin asks them not to. After an update or a change to the header buttons, the buttons could misbehave until that cache ran out. The script's address now changes with each update and each button change, so browsers always fetch the current one.\n\nTip for Cloudflare users: setting *Caching \u2192 Configuration \u2192 Browser Cache TTL* to **Respect Existing Headers** keeps Cloudflare from doing this to the rest of Jellyfin's web app too.\n\n### Upgrade\nUpdate **Doomsday** in *Dashboard \u2192 Plugins* and restart Jellyfin.",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/tjklint/jellyfin-doomsday/releases/download/v2.0.2/doomsday_2.0.2.0.zip",
+        "checksum": "30e87b054b3b03ed5699858488f8222c",
+        "timestamp": "2026-12-08T02:40:10Z"
+      },
+      {
+        "version": "2.0.1.0",
+        "changelog": "A quick fix for something reported right after v2.0.0.\n\n### Fixed\n- **\"Page not found\" from the Doomsday buttons.** With Plugin Pages installed, clicking the Doomsday header button or menu link could show Jellyfin's *Page not found*, while going to `/Doomsday/` directly worked.\n  - **Why:** Plugin Pages adds its page by patching part of Jellyfin's web app. A browser, or a proxy like Cloudflare, can keep running an older copy from before that patch, so Jellyfin doesn't recognise the page yet.\n  - **Now:** when that happens, Doomsday opens its own page instead, on the franchise you clicked, and links there for the rest of your session.\n\nIf you see it, a hard refresh (Ctrl+Shift+R, or clearing the Jellyfin app's cache) also brings the in-app page back. If you just installed Plugin Pages or File Transformation, restart Jellyfin once too.\n\n### Upgrade\nUpdate **Doomsday** in *Dashboard \u2192 Plugins* and restart Jellyfin.",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/tjklint/jellyfin-doomsday/releases/download/v2.0.1/doomsday_2.0.1.0.zip",
+        "checksum": "02aba6f87b2801e9160b3c188c7b1108",
+        "timestamp": "2026-12-08T02:29:54Z"
+      },
+      {
+        "version": "2.0.0.0",
+        "changelog": "Doomsday isn't just the MCU anymore. Star Wars, Star Trek, Middle-earth and X-Men now have their own road maps, the most-asked-for thing from your feedback. \ud83d\udfe2\n\n<img src=\"https://raw.githubusercontent.com/tjklint/jellyfin-doomsday/main/docs/media/picker.jpg\" alt=\"The franchise picker: MCU and Star Wars ticked, with how much of each is in the library\" style=\"max-width:100%;max-height:320px\">\n\n### Added\n- **Four new franchises: Star Wars, Star Trek, Middle-earth and X-Men.** Each has its own colours, emblem and character debuts, and every film and series released up to December 2026.\n- **Pick your franchises.** The first time you open Doomsday, you choose the franchises you want to see. The ones you already have titles for come pre-ticked. You can change your picks any time with **Edit**, and they're saved to your account, so every device shows the same ones.\n- **Watch orders fans actually use.** Every franchise has release order and story order, researched from current guides (StarWars.com's official timeline, StarTrek.com's viewing guide and others). A franchise gets a third route only where fans actually use one:\n  - Star Wars' **Machete order**\n  - Middle-earth's **film saga**: Peter Jackson's films only, without The Rings of Power\n  - the MCU's **Road to Doomsday**, as before\n- **Header buttons and menu links per franchise.** Admins can give any franchise its own header button or side-menu link that opens Doomsday on that franchise, in its colours. You can also hide a franchise for everyone. All of this is in the plugin's settings.\n- **Backdrops for titles you don't own yet.** When you don't own anything from a franchise or chapter, its card shows the title's backdrop, fetched once through your server's TMDB provider and cached there. Before, the card was blank.\n\n<img src=\"https://raw.githubusercontent.com/tjklint/jellyfin-doomsday/main/docs/media/franchise-buttons.jpg\" alt=\"Doomsday, Star Trek and Star Wars buttons in Jellyfin&#x27;s header\" style=\"max-width:100%;max-height:320px\">",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/tjklint/jellyfin-doomsday/releases/download/v2.0.0/doomsday_2.0.0.0.zip",
+        "checksum": "3cb1676192187da9f4bf184cf7eaa48d",
+        "timestamp": "2026-12-08T01:48:17Z"
+      },
+      {
+        "version": "1.1.0.0",
+        "changelog": "Collections, covers, and better matching, all from your feedback on Reddit. \ud83d\udfe2\n\n<img src=\"https://raw.githubusercontent.com/tjklint/jellyfin-doomsday/main/docs/media/covers.jpg\" alt=\"Doomsday&#x27;s covers on Jellyfin&#x27;s Collections and Playlists pages\" style=\"max-width:100%;max-height:320px\">\n\n### Added\n- **Ordered collections.** Save any route as a Jellyfin collection that keeps the route's order instead of sorting by date. Shows are added as just the seasons on the route. Collections are shared with everyone on your server, so the button only appears for people who can manage collections.\n- **Playlist and collection covers.** Each route gets its own cover, square for playlists and a poster for collections. Playlists you made with 1.0 get theirs the next time you save them. A cover you upload yourself is never replaced.\n\n<img src=\"https://raw.githubusercontent.com/tjklint/jellyfin-doomsday/main/docs/media/collection.jpg\" alt=\"The chronological collection, starting with Captain America\" style=\"max-width:100%;max-height:320px\">\n\n<img src=\"https://raw.githubusercontent.com/tjklint/jellyfin-doomsday/main/docs/media/save-route.jpg\" alt=\"Save as playlist and Save as collection on the map\" style=\"max-width:100%;max-height:320px\">\n\n### Fixed\n- **Titles you own showing as locked.** Matching used only TMDB ids. Doomsday now also matches on IMDb and TVDB ids, and unidentified items by title and year. That fixes libraries identified by other providers and localized libraries.\n\n### Good to know\nCollections keep the route's order in Jellyfin's web app, but its collection page lists movies before shows. Some apps also sort collections by name or date on their own. To watch in order, use the playlist: it stays in order in every Jellyfin app.\n\n### Upgrade\nUpdate **Doomsday** in *Dashboard \u2192 Plugins* and restart Jellyfin. New install? See the [README](https://github.com/tjklint/jellyfin-doomsday#install).",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/tjklint/jellyfin-doomsday/releases/download/v1.1.0/doomsday_1.1.0.0.zip",
+        "checksum": "188dc90a0bcc425d8cef655d0b65aeb3",
+        "timestamp": "2026-12-07T20:02:20Z"
+      },
+      {
+        "version": "1.0.1.0",
+        "changelog": "Seven MCU titles that were missing from the map. \ud83d\udfe2\n\n### Added\n- **VisionQuest**, which introduces Jocasta and Paladin\n- **Daredevil: Born Again** season 2\n- **The Punisher: One Last Kill**\n- **What If...?** seasons 2 and 3, with Kahhori's debut\n- **Eyes of Wakanda** and **Marvel Zombies**\n\nThey're in the release and chronological routes. *Road to Doomsday* is unchanged.\n\n### Upgrade\nUpdate **Doomsday** in *Dashboard \u2192 Plugins* and restart Jellyfin. New install? See the [README](https://github.com/tjklint/jellyfin-doomsday#install).",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/tjklint/jellyfin-doomsday/releases/download/v1.0.1/doomsday_1.0.1.0.zip",
+        "checksum": "1bb311eda20501f62fa01b7fc9098915",
+        "timestamp": "2026-12-07T03:54:59Z"
+      },
+      {
+        "version": "1.0.0.0",
+        "changelog": "The road to *Avengers: Doomsday*, in your Jellyfin. \ud83d\udfe2\n\n<img src=\"https://raw.githubusercontent.com/tjklint/jellyfin-doomsday/main/docs/media/demo.gif\" alt=\"Doomsday\" style=\"max-width:100%;max-height:320px\">\n\n### Highlights\n- **The MCU as a road map**: 55 titles in three routes (release order, chronological, and *Road to Doomsday*, the 20 essentials), grouped into phases.\n- **Your real progress**: watched titles light up from your Jellyfin history on any client. Titles you don't own show as locked, grayscale posters.\n- **Characters you've met**: 119 hand-curated debuts, in colour once you've seen them, and Doctor Doom waiting at the end.\n- **One-click playlists**: save a route as a native Jellyfin playlist that plays in order in every Jellyfin app.\n- **A countdown** to Dec 18, 2026.\n- **Feels built in**: a Doomsday button in Jellyfin's header and an in-app page, with the optional File Transformation and Plugin Pages plugins.\n\n### Install\nRequires **Jellyfin 12.4+**. In *Dashboard \u2192 Plugins \u2192 Repositories*, add\n\n```\nhttps://raw.githubusercontent.com/tjklint/jellyfin-doomsday/gh-pages/manifest.json\n```\n\nthen install **Doomsday** from the catalog and restart. Or unzip the attached `doomsday_1.0.0.0.zip` into `<config>/plugins/Doomsday/` and restart.\n\nOpen `https://<your-jellyfin>/Doomsday/`, or use the header button.",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/tjklint/jellyfin-doomsday/releases/download/v1.0.0/doomsday_1.0.0.0.zip",
+        "checksum": "9bd63f1eeff501a7253d0aa9113a3b29",
+        "timestamp": "2026-12-07T01:36:30Z"
+      }
+    ],
+    "description": "Franchise watch orders as road maps: the MCU, Star Wars, Star Trek, Middle-earth and more, with native playlists.",
+    "overview": "Walk your franchises as a map. Owned titles unlock, watched ones light up, and any route becomes a playlist.",
+    "imageUrl": "https://raw.githubusercontent.com/tjklint/jellyfin-doomsday/main/docs/media/plugin-card.jpg"
+  }
+]
