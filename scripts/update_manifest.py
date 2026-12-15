@@ -10,8 +10,10 @@ Run it once per build (Jellyfin 10.10, 10.11, 12.x), oldest first, so the newest
 """
 import datetime
 import hashlib
+import html
 import json
 import pathlib
+import re
 import sys
 
 GUID = "81b22e4d-41fe-45f9-a86b-3600b32c8bd4"
@@ -19,6 +21,22 @@ GUID = "81b22e4d-41fe-45f9-a86b-3600b32c8bd4"
 IMAGE_URL = "https://raw.githubusercontent.com/tjklint/jellyfin-doomsday/main/docs/media/plugin-card.jpg"
 DESCRIPTION = "Franchise watch orders as road maps: the MCU, Star Wars, Star Trek, Middle-earth and more, with native playlists."
 OVERVIEW = "Walk your franchises as a map. Owned titles unlock, watched ones light up, and any route becomes a playlist."
+
+MARKDOWN_IMAGE = re.compile(r"!\[([^\]]*)\]\((\S+?)\)")
+# An image the release workflow's length limit cut in half, at the very end.
+CUT_IMAGE = re.compile(r"\s*!\[[^\]]*(\](\([^)\s]*)?)?\Z")
+
+
+def fit_images(changelog: str) -> str:
+    """Keeps screenshots inside Jellyfin's version history.
+
+    Jellyfin shows markdown images at full size, so a wide screenshot runs out of the panel. It does
+    allow HTML, so each one becomes an <img> that can't outgrow the column.
+    """
+    return MARKDOWN_IMAGE.sub(
+        lambda m: f'<img src="{html.escape(m[2])}" alt="{html.escape(m[1])}" style="max-width:100%;max-height:320px">',
+        CUT_IMAGE.sub("", changelog),
+    )
 
 
 def main() -> None:
@@ -48,6 +66,10 @@ def main() -> None:
         "checksum": hashlib.md5(pathlib.Path(zip_path).read_bytes()).hexdigest(),
         "timestamp": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
     })
+
+    # Every version, so the ones already in the manifest are fixed too.
+    for v in plugin["versions"]:
+        v["changelog"] = fit_images(v["changelog"])
 
     path.write_text(json.dumps(manifest, indent=2) + "\n")
     print(f"manifest now lists {len(plugin['versions'])} version(s); newest {version}")
